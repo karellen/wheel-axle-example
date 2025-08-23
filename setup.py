@@ -42,7 +42,6 @@ setup(
         'Development Status :: 5 - Production/Stable',
         'Environment :: Console',
         'Intended Audience :: Developers',
-        'License :: OSI Approved :: Apache Software License',
         'Topic :: Software Development :: Build Tools',
     ],
     keywords='',
@@ -51,7 +50,7 @@ setup(
     maintainer='Arcadiy Ivanov',
     maintainer_email='arcadiy@karellen.co',
 
-    license='Apache License, Version 2.0',
+    license='Apache-2.0',
 
     url='https://karellen.co',
     project_urls={
